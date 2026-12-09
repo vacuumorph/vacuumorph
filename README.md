@@ -1,67 +1,30 @@
 <div align="center">
-
-# Whats up! I'm Pedro Lucas
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5FBF&center=true&vCenter=true&width=500&lines=Vacuumorph+%F0%9F%9A%80;Python+%26+JS+Enthusiast;AI+%2F+Frontend+builder;Always+learning+something+new+%F0%9F%8C%B1)](https://git.io/typing-svg)
-
+  <img src="assets/header.svg" alt="Pedro Lucas: English teacher, builds his own tools, runs NixOS" width="100%">
 </div>
 
----
+I teach English in Brazil and write the software my work runs on. Most of it started as a chore I didn't want to do by hand twice: logging lessons, drafting legal paperwork, booking clients, keeping notes in order. It's small, personal software, and I use it daily.
 
-## 🛠 Technical Skills
+### What I build
 
-### 💻 Languages
+| | |
+|---|---|
+| **Lesson companion** | Listens to online lessons, keeps the transcript and drafts lesson notes and reports when class ends. Python, speech-to-text, LLMs. |
+| **Legal assistant over WhatsApp** | Turns voice notes and messages into drafted `.docx` filings for a small law office. Runs in Docker on a VPS I maintain. |
+| **Booking app** | Scheduling with Google Calendar sync. Rust, axum, sqlx, SQLite. |
+| **New-tab widget engine** | Live SVG widgets for a browser start page that runs no JavaScript at all: a local server draws them and streams updates. Python. |
+| **Sites for a cultural nonprofit** | Institutional site and public docs portal. Next.js, Astro. |
+| [**ComexAgent**](https://github.com/vacuumorph/ComexAgent) | Classifies goods under Brazil's NCM codes with LLMs and simulates import taxes. |
+| [**Tradegator**](https://github.com/vacuumorph/tradegator) | One searchable page for the tools people in foreign trade open every day. |
 
-![Python](https://img.shields.io/badge/Python-8B5FBF?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-7A4BA3?style=flat&logo=javascript&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-6A3787?style=flat&logo=typescript&logoColor=white)
+### How I work
 
-### 🔧 Technologies
+My desktop is NixOS with Hyprland, rebuilt from a single config file in git. My notes live in an Obsidian vault that AI agents read and write. A linter I wrote keeps it tidy, and every change is a commit I can roll back.
 
-![Git](https://img.shields.io/badge/Git-8B5FBF?style=flat&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-7A4BA3?style=flat&logo=docker&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-6A3787?style=flat&logo=node.js&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-8B5FBF?style=flat&logo=linux&logoColor=white)
+### Stack
 
-### 🛠️ Tools
+<img src="https://skillicons.dev/icons?i=py,ts,rust,nix,react,nextjs,astro,tailwind,docker,linux,sqlite,obsidian&theme=dark&perline=12" alt="Python, TypeScript, Rust, Nix, React, Next.js, Astro, Tailwind, Docker, Linux, SQLite, Obsidian">
 
-![VSCode](https://img.shields.io/badge/VSCode-7A4BA3?style=flat&logo=visual-studio-code&logoColor=white)
-![npm](https://img.shields.io/badge/npm-6A3787?style=flat&logo=npm&logoColor=white)
-![pip](https://img.shields.io/badge/pip-8B5FBF?style=flat&logo=pypi&logoColor=white)
+### Find me
 
----
-
-## 🔥 Current Focus
-
-- 🎨 **Frontend & UI** — interfaces modernas, acessíveis e bonitas
-- 🤖 **IA / Machine Learning** — automações, LLMs e integrações inteligentes
-
----
-
-## 🎯 Interests & Hobbies
-
-- 🎮 **Games** — boas histórias e competitivo
-- 🎵 **Música** — trilha sonora pra codar e pra vida
-- 🧘 **Yoga** — equilíbrio entre mente e corpo
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=vacuumorph&show_icons=true&theme=tokyonight&title_color=8B5FBF&icon_color=7A4BA3&border_color=6A3787&hide_border=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=vacuumorph&layout=compact&theme=tokyonight&title_color=8B5FBF&border_color=6A3787)
-
-</div>
-
----
-
-## 📫 Connect With Me
-
-<div align="center">
-
-[![Discord](https://img.shields.io/badge/Discord-8B5FBF?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/vacuumpedro)
-
-</div>
+[![English for tech people](https://img.shields.io/badge/English_for_tech_people-pedrolucasenglish.dev-b4befe?style=flat-square&labelColor=11111b)](https://pedrolucasenglish.dev)
+[![Discord](https://img.shields.io/badge/Discord-vacuumpedro-b4befe?style=flat-square&logo=discord&logoColor=11111b&labelColor=cba6f7)](https://discord.com/users/vacuumpedro)

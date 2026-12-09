@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="Pedro Lucas">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b4befe"/>
+      <stop offset="1" stop-color="#cba6f7"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7">
+      <stop offset="0" stop-color="#b4befe" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#b4befe" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#313244"/>
+    </pattern>
+    <style>
+      text { font-family: 'JetBrains Mono', 'JetBrainsMono Nerd Font', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+      .cursor { animation: blink 1.1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+    </style>
+  </defs>
+  <rect x="1.5" y="1.5" width="1197" height="277" rx="12" fill="#11111b" stroke="url(#edge)" stroke-width="3"/>
+  <rect x="3" y="3" width="1194" height="274" rx="11" fill="url(#dots)"/>
+  <rect x="3" y="3" width="1194" height="274" rx="11" fill="url(#glow)"/>
+  <g transform="translate(64 0)">
+    <text x="0" y="92" font-size="22" fill="#6c7086">~ <tspan fill="#b4befe">❯</tspan> <tspan fill="#a6adc8">whoami</tspan></text>
+    <text x="0" y="164" font-size="64" font-weight="700" fill="#cdd6f4">Pedro Lucas<tspan class="cursor" fill="#b4befe">_</tspan></text>
+    <text x="0" y="212" font-size="22" fill="#a6adc8">English teacher <tspan fill="#585b70">·</tspan> builds his own tools <tspan fill="#585b70">·</tspan> runs NixOS</text>
+  </g>
+</svg>

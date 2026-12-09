@@ -13,8 +13,6 @@ I teach English in Brazil and write the software my work runs on. Most of it sta
 | **Booking app** | Scheduling with Google Calendar sync. Rust, axum, sqlx, SQLite. |
 | **New-tab widget engine** | Live SVG widgets for a browser start page that runs no JavaScript at all: a local server draws them and streams updates. Python. |
 | **Sites for a cultural nonprofit** | Institutional site and public docs portal. Next.js, Astro. |
-| [**ComexAgent**](https://github.com/vacuumorph/ComexAgent) | Classifies goods under Brazil's NCM codes with LLMs and simulates import taxes. |
-| [**Tradegator**](https://github.com/vacuumorph/tradegator) | One searchable page for the tools people in foreign trade open every day. |
 
 ### How I work
 
